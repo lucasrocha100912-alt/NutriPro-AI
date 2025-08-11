@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NutriPro - Sua IA Nutricionista</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Biblioteca de animação AOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --verde-escuro: #1b5e20;
+      --verde-claro: #a5d6a7;
+      --branco: #ffffff;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, var(--verde-claro), #c8e6c9);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, var(--verde-escuro), #388e3c);
+      color: var(--branco);
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 15px;
+      max-width: 1100px;
+      margin: 30px auto;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    section {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 30px;
+      background: var(--branco);
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .vsl iframe {
+      width: 100%;
+      max-width: 800px;
+      height: 450px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: var(--verde-escuro);
+      margin-bottom: 20px;
+      font-size: 2rem;
+      text-align: center;
+    }
+    .benefits-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .benefit-card {
+      background: var(--branco);
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+    .benefit-card:hover {
+      transform: translateY(-5px);
+    }
+    .benefit-card i {
+      font-size: 2rem;
+      color: var(--verde-escuro);
+      margin-bottom: 10px;
+    }
+    .testimonials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .testimonial {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 320px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .offer {
+      background: var(--verde-claro);
+      color: var(--verde-escuro);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    .price {
+      font-size: 2rem;
+      margin: 15px 0;
+    }
+    .price del {
+      font-size: 1.2rem;
+      opacity: 0.8;
+      margin-right: 10px;
+    }
+    .offer-benefits {
+      text-align: left;
+      margin-top: 20px;
+      display: inline-block;
+    }
+    .offer-benefits li {
+      margin: 8px 0;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 20px;
+      background: var(--verde-escuro);
+      color: var(--branco);
+      padding: 15px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.2rem;
+      transition: background 0.3s, color 0.3s;
+    }
+    .cta-button:hover {
+      background: #145a14;
+    }
+    /* Botão flutuante do WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 2rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      z-index: 100;
+    }
+    .whatsapp-float i {
+      margin-top: 14px;
+    }
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .vsl iframe {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header data-aos="fade-down">
+    <h1>Você já tentou de tudo e nada deu certo?</h1>
+    <p>Conheça a NutriPro, a IA que vai transformar sua saúde e seu corpo.</p>
+  </header>
+
+  <section class="vsl" data-aos="zoom-in">
+    <iframe 
+      src="https://www.youtube.com/embed/SzXFjaUS9Yc" 
+      allowfullscreen
+      width="800" 
+      height="450"
+      title="VSL NutriPro"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+    </iframe>
+  </section>
+
+  <section data-aos="fade-up">
+    <h2>Por que escolher a NutriPro?</h2>
+    <div class="benefits-list">
+      <div class="benefit-card">
+        <i class="fas fa-clock"></i>
+        <h3>Disponível 24h</h3>
+        <p>Suporte contínuo e personalizado para sua jornada.</p>
+      </div>
+      <div class="benefit-card">
+        <i class="fas fa-money-bill-wave"></i>
+        <h3>Preço acessível</h3>
+        <p>Qualidade premium por um valor justo.</p>
+      </div>
+      <div class="benefit-card">
+        <i class="fas fa-dumbbell"></i>
+        <h3>Treinos personalizados</h3>
+        <p>Feitos sob medida para o seu corpo e objetivo.</p>
+      </div>
+      <div class="benefit-card">
+        <i class="fas fa-apple-alt"></i>
+        <h3>Plano alimentar</h3>
+        <p>Receitas e cardápios criados especialmente para você.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-aos="fade-up">
+    <h2>Como funciona?</h2>
+    <p>Você informa seus dados como nome, idade, peso, altura e objetivos.  
+    A NutriPro cria um planejamento alimentar e de treinos totalmente personalizado, utilizando inteligência artificial de última geração.</p>
+  </section>
+
+  <section data-aos="fade-up">
+    <h2>O que dizem nossos clientes</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        “Em poucas semanas já vi resultados incríveis. A NutriPro mudou minha vida!” <br> <strong>- Maria S.</strong>
+      </div>
+      <div class="testimonial">
+        “Praticidade e resultado! Melhor investimento que já fiz.” <br> <strong>- João P.</strong>
+      </div>
+      <div class="testimonial">
+        “Planos realmente feitos para mim. Nunca foi tão fácil seguir um treino.” <br> <strong>- Ana L.</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="offer" data-aos="zoom-in">
+    <h2>Oferta Especial</h2>
+    <p class="price"><del>R$ 197,00</del> <strong>R$ 49,90</strong></p>
+    <ul class="offer-benefits">
+      <li>? Plano alimentar personalizado</li>
+      <li>? Treino adaptado ao seu objetivo</li>
+      <li>? Suporte 24h via IA</li>
+      <li>? Receitas e dicas exclusivas</li>
+      <li>? Acesso vitalício ao plano</li>
+    </ul>
+    <a href="https://wa.me/5575987053807" target="_blank" class="cta-button">Garanta o NutriPro já</a>
+  </section>
+
+  <!-- Botão WhatsApp flutuante -->
+  <a href="https://wa.me/5575987053807" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
